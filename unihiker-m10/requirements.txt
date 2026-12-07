@@ -3,7 +3,7 @@
 # IMPORTANTE (antes de pip install):
 #   Este proyecto usa Python 3.8.5 via pyenv.
 #   Sin esto, `python`/`pip` pueden ser el 3.7 del sistema y fallan
-#   onnxruntime / wheels aarch64.
+#   onnxruntime / tflite-runtime / wheels aarch64.
 #
 #   pyenv global 3.8.5
 #   python --version          # debe decir 3.8.5
@@ -17,4 +17,5 @@
 
 numpy
 onnxruntime
+tflite-runtime
 unihiker
