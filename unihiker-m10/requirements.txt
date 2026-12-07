@@ -1,0 +1,20 @@
+# UNIHIKER M10 — dependencias Python
+#
+# IMPORTANTE (antes de pip install):
+#   Este proyecto usa Python 3.8.5 via pyenv.
+#   Sin esto, `python`/`pip` pueden ser el 3.7 del sistema y fallan
+#   onnxruntime / wheels aarch64.
+#
+#   pyenv global 3.8.5
+#   python --version          # debe decir 3.8.5
+#   which python
+#   pip install -U pip
+#   pip install -r requirements.txt
+#
+# Volver al Python de la placa:
+#   pyenv global system       # 3.7.3
+#
+
+numpy
+onnxruntime
+unihiker
